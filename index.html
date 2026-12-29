@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>새벽섬 원정기</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="view"></canvas>
+
+  <div id="hud" class="hidden">
+    <div id="status">
+      <canvas id="face" width="20" height="20"></canvas>
+      <div class="bars">
+        <div class="bar hp"><i id="hpFill"></i><span id="hpText"></span></div>
+        <div class="bar sp"><i id="spFill"></i><span id="spText"></span></div>
+        <div class="bar xp"><i id="xpFill"></i></div>
+        <div id="lv"></div>
+      </div>
+    </div>
+    <div id="right">
+      <canvas id="minimap" width="60" height="60"></canvas>
+      <button id="menuBtn">메뉴</button>
+    </div>
+    <div id="quest"></div>
+    <div id="log"></div>
+    <div id="actions">
+      <button id="potionBtn" class="round">물약<b id="potionCount"></b></button>
+      <button id="attackBtn" class="round big">공격</button>
+    </div>
+    <div id="skillbar"></div>
+  </div>
+
+  <div id="title" class="screen">
+    <h1>새벽섬<br><em>원정기</em></h1>
+    <button id="continueBtn">이어하기</button>
+    <button id="newBtn">새로 시작</button>
+  </div>
+
+  <div id="dialog" class="hidden">
+    <canvas id="portrait" width="32" height="32"></canvas>
+    <div class="box"><strong id="who"></strong><p id="line"></p><small>화면을 눌러 계속 ▶</small></div>
+  </div>
+
+  <div id="menu" class="screen paper hidden">
+    <nav>
+      <button data-tab="skill">스킬</button>
+      <button data-tab="item">아이템</button>
+      <button data-tab="stat">상태</button>
+      <button data-tab="shop" id="shopTab">상점</button>
+      <button id="closeMenu">닫기</button>
+    </nav>
+    <div id="menuBody"></div>
+  </div>
+</div>
+<script src="js/art.js"></script>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
